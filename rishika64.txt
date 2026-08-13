@@ -1,3 +1,5 @@
-hello every onr 
-welcome to devolab
+hello every one
+welcome to cloud and devops lab 
+this after pull 
+
 
